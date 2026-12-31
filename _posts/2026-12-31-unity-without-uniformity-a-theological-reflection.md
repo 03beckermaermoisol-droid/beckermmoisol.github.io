@@ -5,6 +5,7 @@ author: Becker M. Moisol
 categories:
   - "\tTheology, Biblical Studies"
 excerpt: A theological reflection on Christian unity and diversity.
+cover: /assets/uploads/Theology.jpg
 layout: post
 published: true
 ---
